@@ -1,0 +1,75 @@
+<HTML>
+<HEAD>
+<meta charset="UTF-8">
+<title>io.github.restioson.kettle.api.entity - core</title>
+<link rel="stylesheet" href="..\..\style.css">
+</HEAD>
+<BODY>
+<a href="../index.html">core</a>&nbsp;/&nbsp;<a href=".">io.github.restioson.kettle.api.entity</a><br/>
+<br/>
+<h2>Package io.github.restioson.kettle.api.entity</h2>
+<h3>Types</h3>
+<table>
+<tbody>
+<tr>
+<td>
+<a href="-graphics-component/index.html">GraphicsComponent</a></td>
+<td>
+<code><span class="keyword">class </span><span class="identifier">GraphicsComponent</span>&nbsp;<span class="symbol">:</span>&nbsp;<span class="identifier">Component</span><span class="symbol">, </span><span class="identifier">Poolable</span></code>
+<p>Component for graphics</p>
+</td>
+</tr>
+<tr>
+<td>
+<a href="-health-component/index.html">HealthComponent</a></td>
+<td>
+<code><span class="keyword">class </span><span class="identifier">HealthComponent</span>&nbsp;<span class="symbol">:</span>&nbsp;<span class="identifier">Component</span><span class="symbol">, </span><span class="identifier">Poolable</span></code>
+<p>Component for health</p>
+</td>
+</tr>
+<tr>
+<td>
+<a href="-position-component/index.html">PositionComponent</a></td>
+<td>
+<code><span class="keyword">class </span><span class="identifier">PositionComponent</span>&nbsp;<span class="symbol">:</span>&nbsp;<span class="identifier">Component</span><span class="symbol">, </span><span class="identifier">Poolable</span></code>
+<p>Component for position</p>
+</td>
+</tr>
+<tr>
+<td>
+<a href="-velocity-component/index.html">VelocityComponent</a></td>
+<td>
+<code><span class="keyword">class </span><span class="identifier">VelocityComponent</span>&nbsp;<span class="symbol">:</span>&nbsp;<span class="identifier">Component</span><span class="symbol">, </span><span class="identifier">Poolable</span></code>
+<p>Component for movement</p>
+</td>
+</tr>
+</tbody>
+</table>
+<h3>Annotations</h3>
+<table>
+<tbody>
+<tr>
+<td>
+<a href="-requires-component/index.html">RequiresComponent</a></td>
+<td>
+<code><span class="keyword">annotation</span> <span class="keyword">class </span><span class="identifier">RequiresComponent</span></code>
+<p>Annotation for Components which denotes that they require that any entity that contains it needs another specific component</p>
+</td>
+</tr>
+</tbody>
+</table>
+<h3>Exceptions</h3>
+<table>
+<tbody>
+<tr>
+<td>
+<a href="-requires-component-exception/index.html">RequiresComponentException</a></td>
+<td>
+<code><span class="keyword">class </span><span class="identifier">RequiresComponentException</span>&nbsp;<span class="symbol">:</span>&nbsp;<span class="identifier">Exception</span></code>
+<p>Exception thrown when an entity had a Component that has the <a href="-requires-component/index.html">RequiresComponent</a> annotation but does not have the required Component</p>
+</td>
+</tr>
+</tbody>
+</table>
+</BODY>
+</HTML>

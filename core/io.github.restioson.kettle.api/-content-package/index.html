@@ -1,0 +1,59 @@
+<HTML>
+<HEAD>
+<meta charset="UTF-8">
+<title>ContentPackage - core</title>
+<link rel="stylesheet" href="..\..\..\style.css">
+</HEAD>
+<BODY>
+<a href="../../index.html">core</a>&nbsp;/&nbsp;<a href="../index.html">io.github.restioson.kettle.api</a>&nbsp;/&nbsp;<a href=".">ContentPackage</a><br/>
+<br/>
+<h1>ContentPackage</h1>
+<code><span class="keyword">interface </span><span class="identifier">ContentPackage</span></code> <a href="https://github.com/Restioson/kettle-engine/tree/master/core/src/kotlin/io/github/restioson/kettle/api/ContentPackage.kt#L8">(source)</a>
+<p>Interface for Content Package main classes</p>
+<h3>Functions</h3>
+<table>
+<tbody>
+<tr>
+<td>
+<a href="create.html">create</a></td>
+<td>
+<code><span class="keyword">abstract</span> <span class="keyword">fun </span><span class="identifier">create</span><span class="symbol">(</span><span class="identifier" id="io.github.restioson.kettle.api.ContentPackage$create(io.github.restioson.kettle.Kettle)/engine">engine</span><span class="symbol">:</span>&nbsp;<a href="../../io.github.restioson.kettle/-kettle/index.html"><span class="identifier">Kettle</span></a><span class="symbol">)</span><span class="symbol">: </span><span class="identifier">Unit</span></code>
+<p>Called on load of Content Package. Initialise everything here</p>
+</td>
+</tr>
+<tr>
+<td>
+<a href="dispose.html">dispose</a></td>
+<td>
+<code><span class="keyword">abstract</span> <span class="keyword">fun </span><span class="identifier">dispose</span><span class="symbol">(</span><span class="symbol">)</span><span class="symbol">: </span><span class="identifier">Unit</span></code>
+<p>Called on dispose of application. Dispose of any assets with internal references</p>
+</td>
+</tr>
+<tr>
+<td>
+<a href="pause.html">pause</a></td>
+<td>
+<code><span class="keyword">abstract</span> <span class="keyword">fun </span><span class="identifier">pause</span><span class="symbol">(</span><span class="symbol">)</span><span class="symbol">: </span><span class="identifier">Unit</span></code>
+<p>Called on pause of application by libGDX, by Kettle, at the end of it's lifecycle, or before <a href="../../io.github.restioson.kettle/-kettle/dispose.html">dispose</a> is called.</p>
+</td>
+</tr>
+<tr>
+<td>
+<a href="resume.html">resume</a></td>
+<td>
+<code><span class="keyword">abstract</span> <span class="keyword">fun </span><span class="identifier">resume</span><span class="symbol">(</span><span class="symbol">)</span><span class="symbol">: </span><span class="identifier">Unit</span></code>
+<p>Called on resume of application by libGDX, or by Kettle.</p>
+</td>
+</tr>
+<tr>
+<td>
+<a href="tick.html">tick</a></td>
+<td>
+<code><span class="keyword">abstract</span> <span class="keyword">fun </span><span class="identifier">tick</span><span class="symbol">(</span><span class="identifier" id="io.github.restioson.kettle.api.ContentPackage$tick(kotlin.Double)/delta">delta</span><span class="symbol">:</span>&nbsp;<span class="identifier">Double</span><span class="symbol">)</span><span class="symbol">: </span><span class="identifier">Unit</span></code>
+<p>Called once every tick. Update internal things</p>
+</td>
+</tr>
+</tbody>
+</table>
+</BODY>
+</HTML>
