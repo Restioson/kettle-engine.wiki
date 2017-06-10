@@ -13,7 +13,7 @@ class MyClass {
          * It will only be logged if the message's log level is greater or equal to
          * the set log level. For production, INFO is recommended. For debugging,
          * DEBUG is recommended. For even finer debugging, TRACE is recommended
-        /*
+         */
 
         logger.fatal("This will show up with the FATAL tag")
         logger.error("This will show up with the ERROR tag")
