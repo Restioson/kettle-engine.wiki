@@ -2,8 +2,6 @@ The Box2D physics engine is packaged with Kettle as a dependency. The recommende
 
 ## Example
 ```kotlin
-
-/* ... */
 level.entityEngine.apply {
     addEntity(
             createEntity()
@@ -14,7 +12,6 @@ level.entityEngine.apply {
                     )
     )
 }
-/* ... */
 ```
 
 This prevents memory allocation, though for code not requiring memory allocation one can do the following:
