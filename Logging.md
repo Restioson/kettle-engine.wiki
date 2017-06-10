@@ -23,3 +23,22 @@ class MyClass {
     }
 }
 ```
+
+## Lazy Logging
+If you have a big `StringBuilder` or formatted string which won't always be logged depending on the log level, you may want to consider lazy logging:
+```kotlin
+logger.debug { 
+    StringBuilder()
+        .append("This ")
+        .append("is ")
+        .append("going ")
+        .append("to ")
+        .append("take ")
+        .append("a ")
+        .append("while")
+    .toString()
+}
+```
+
+The lambda passed to `debug` will only be executed if the log level is correct.
+
