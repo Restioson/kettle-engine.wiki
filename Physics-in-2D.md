@@ -8,7 +8,8 @@ this.level.entityEngine.apply {
                     .add(BodyComponentBuilder()
                             .withBody(BodyDef.BodyType.yourType)
                             .withBoxFixture(width, height, true)
-                            .build(this, this@ContaingClassName.level.world) // This now refers to the entity engine, as we are in
+                            .build(this, this@ContaingClassName.level.world) // This now
+                                                      // refers to the entity engine, as we are in
                                                       // apply {}. To reference the containing class, use
                                                       // this@ContainingClassName
                     )
