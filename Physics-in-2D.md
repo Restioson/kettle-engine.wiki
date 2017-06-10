@@ -26,6 +26,7 @@ val builder = BodyComponentBuilder()
 builder
     .withBody(BodyDef.BodyType.yourType)
     .withBoxFixture(width, height, true)
+entity.add(builder.build(this.entityEngine, this.level.world))
 
-this.level.entityEngine.addEntity(builder.build(entityEngine, this.level.world))
+this.level.entityEngine.addEntity(entity)
 ```
