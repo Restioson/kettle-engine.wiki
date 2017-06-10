@@ -2,13 +2,13 @@ The Box2D physics engine is packaged with Kettle as a dependency. The recommende
 
 ## Example
 ```kotlin
-level.entityEngine.apply {
+this.level.entityEngine.apply {
     addEntity(
             createEntity()
                     .add(BodyComponentBuilder()
                             .withBody(BodyDef.BodyType.yourType)
                             .withBoxFixture(width, height, true)
-                            .build(this, level.world) // This now refers to the entity engine, as we are in
+                            .build(this, this@ContaingClassName.level.world) // This now refers to the entity engine, as we are in
                                                       // apply {}. To reference the containing class, use
                                                       // this@ContainingClassName
                     )
@@ -18,12 +18,12 @@ level.entityEngine.apply {
 
 This prevents memory allocation, though for code not requiring memory allocation one can do the following:
 ```kotlin
-val entity = level.entityEngine.createEntity()
+val entity = this.level.entityEngine.createEntity()
 val builder = BodyComponentBuilder()
 
 builder
     .withBody(BodyDef.BodyType.yourType)
     .withBoxFixture(width, height, true)
 
-level.entityEngine.addEntity(builder.build(entityEngine, level.world))
+this.level.entityEngine.addEntity(builder.build(entityEngine, this.level.world))
 ```
