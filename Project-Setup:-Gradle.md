@@ -46,3 +46,5 @@ dependencies {
     compile 'com.github.restioson:kettle-engine:master-SNAPSHOT' 
 }
 ```
+
+Make sure that when running the jar, run the `xxxx-all.jar`, not just `xxxx.jar`.
