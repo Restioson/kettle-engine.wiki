@@ -26,7 +26,10 @@ buildscript {
     }
     dependencies {
         classpath "org.jetbrains.kotlin:kotlin-gradle-plugin:$kotlin_version"
-        classpath 'com.github.jengelman.gradle.plugins:shadow:2.0.0' // Required to shadow your Content Package
+
+        // Required to shadow your Content Package
+        classpath 'com.github.jengelman.gradle.plugins:shadow:2.0.0' 
+        
     }
 }
 
@@ -37,7 +40,9 @@ repositories {
 
 dependencies {
     compile "org.jetbrains.kotlin:kotlin-stdlib-jre8:$kotlin_version"
-    compile 'com.github.restioson:kettle-engine:master-SNAPSHOT' // SNAPSHOT builds latest commit; replace with a
-                                                                 // release tag for stability
+
+    // SNAPSHOT builds latest commit; replace with a
+    // release tag for stability
+    compile 'com.github.restioson:kettle-engine:master-SNAPSHOT' 
 }
 ```
