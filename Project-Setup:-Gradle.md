@@ -1,0 +1,43 @@
+To include this repository, you need use [jitpack](https://jitpack.io). 
+
+## Example
+
+Here is an example `build.gradle`:
+
+```gradle
+apply plugin: 'java'
+apply plugin: 'kotlin'
+apply plugin: 'idea' // IntelliJ IDEA is strongly recommended but not mandatory
+                     // Remove if using another IDE
+apply plugin: 'com.github.johnrengelman.shadow'
+
+group 'YOUR_GROUP' // Replace with your package/group
+version 'YOUR_VERSION' // Replace with your version
+
+sourceCompatibility = 1.8
+sourceSets.main.java.srcDirs = [ "src/kotlin/" ] // Sample source directory
+
+buildscript {
+    ext.kotlin_version = '1.1.2-4' // Version of kotlin that Kettle uses
+
+    repositories {
+        mavenCentral()
+        jcenter()
+    }
+    dependencies {
+        classpath "org.jetbrains.kotlin:kotlin-gradle-plugin:$kotlin_version"
+        classpath 'com.github.jengelman.gradle.plugins:shadow:2.0.0' // Required to shadow your Content Package
+    }
+}
+
+repositories {
+    mavenCentral()
+    maven { url 'https://jitpack.io' }
+}
+
+dependencies {
+    compile "org.jetbrains.kotlin:kotlin-stdlib-jre8:$kotlin_version"
+    compile 'com.github.restioson:kettle-engine:master-SNAPSHOT' // SNAPSHOT builds latest commit; replace with a
+                                                                 // release tag for stability
+}
+```
