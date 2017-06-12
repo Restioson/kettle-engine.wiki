@@ -1,5 +1,8 @@
 If you're a kind soul and wish to contribute to Kettle, please read through this document.
 
+## How to Contribute
+First, you'll need to clone this repository. Create a separate branch labeled according to the feature you're introducing (some good names are `optimization-rendering`, `feature-sound`, etc). Make your changes, commit & push them, and start a pull request.
+
 ## Style
 
 - No [Hungarian Notation](https://en.wikipedia.org/wiki/Hungarian_notation)
