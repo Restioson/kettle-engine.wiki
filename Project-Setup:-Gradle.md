@@ -7,8 +7,6 @@ Here is an example `build.gradle`:
 ```gradle
 apply plugin: 'java'
 apply plugin: 'kotlin'
-apply plugin: 'idea' // IntelliJ IDEA is strongly recommended but not mandatory
-                     // Remove if using another IDE
 apply plugin: 'com.github.johnrengelman.shadow'
 
 group 'YOUR_GROUP' // Replace with your package/group
@@ -48,3 +46,10 @@ dependencies {
 ```
 
 Make sure that when running the jar, run the `xxxx-all.jar`, not just `xxxx.jar`.
+
+## Using A Custom Launcher
+
+If you need to use a custom launcher (the default is `DesktopLauncher`), you can include these dependencies (instead of `com.github.restioson:kettle-engine:master-SNAPSHOT`):
+
+```gradle
+com.github.restioson:kettle-engine:master-SNAPSHOT
