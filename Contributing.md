@@ -35,3 +35,7 @@ catch (e: Exception) {
 
 ## General
 - Please, *please*, don't break Gradle
+- Use pooling where possible
+- Make APIs simple and clear
+- Avoid unnecessary and temporary allocations
+- Use interfaces to generalise if needed
