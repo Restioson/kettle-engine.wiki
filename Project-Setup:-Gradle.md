@@ -7,16 +7,17 @@ Here is an example `build.gradle`:
 ```gradle
 apply plugin: 'java'
 apply plugin: 'kotlin'
+apply plugin: 'idea'
 apply plugin: 'com.github.johnrengelman.shadow'
 
-group 'YOUR_GROUP' // Replace with your package/group
-version 'YOUR_VERSION' // Replace with your version
+group 'GROUP'
+version 'VERSION'
 
 sourceCompatibility = 1.8
-sourceSets.main.java.srcDirs = [ "src/kotlin/" ] // Sample source directory
+sourceSets.main.java.srcDirs = [ 'src/kotlin/' ]
 
 buildscript {
-    ext.kotlin_version = '1.1.2-4' // Version of kotlin that Kettle uses
+    ext.kotlin_version = '1.1.2-2'
 
     repositories {
         mavenCentral()
@@ -24,33 +25,28 @@ buildscript {
     }
     dependencies {
         classpath "org.jetbrains.kotlin:kotlin-gradle-plugin:$kotlin_version"
-
-        // Required to shadow your Content Package
-        classpath 'com.github.jengelman.gradle.plugins:shadow:2.0.0' 
-        
+        classpath 'com.github.jengelman.gradle.plugins:shadow:2.0.0'
     }
 }
 
 repositories {
     mavenCentral()
-    maven { url 'https://jitpack.io' }
+    maven { url 'http://jitpack.io' }
 }
 
 dependencies {
     compile "org.jetbrains.kotlin:kotlin-stdlib-jre8:$kotlin_version"
-
-    // SNAPSHOT builds latest commit; replace with a
-    // release tag for stability
-    compile 'com.github.restioson:kettle-engine:master-SNAPSHOT' 
+    compile 'com.github.restioson:kettle-engine:development-SNAPSHOT'
 }
+
 ```
 
-Make sure that when running the jar, run the `xxxx-all.jar`, not just `xxxx.jar`.
+
+## Building
+
+To build, you can use the `build` Gradle command.
+Make sure that when running the jar, run the `xxxx-all.jar`, not just `xxxx.jar`. This is the shadowed version.
 
 ## Using A Custom Launcher
 
 If you need to use a custom launcher (the default is `DesktopLauncher`), you must apply the `application` plugin, and set `mainClassName` to your custom launcher.
-
-## Building
-
-To build, you can use the `shadowJar` Gradle command.
