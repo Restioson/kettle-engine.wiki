@@ -40,3 +40,11 @@ catch (e: Exception) {
 - Avoid unnecessary and temporary allocations
 - Use interfaces to generalise if needed
 - Use American English in code. This does not apply in comments
+
+
+## Licensing and Attributions
+- This project is licensed under the Apache 2.0 license. All your code contributed to this project must be Apache 2.0.
+- Do not use `@author` - Git already tracks your contribution
+- Don't put copyright statements
+- If you copy code from somewhere (preferably don't!) attribute the owner
+- Assets included must be licensed under the Creative Commons license (again preferably don't include assets; Content Packages should do this)
