@@ -50,3 +50,7 @@ Make sure that when running the jar, run the `xxxx-all.jar`, not just `xxxx.jar`
 ## Using A Custom Launcher
 
 If you need to use a custom launcher (the default is `DesktopLauncher`), you must apply the `application` plugin, and set `mainClassName` to your custom launcher.
+
+## Building
+
+To build, you can use the `shadowJar` Gradle command.
