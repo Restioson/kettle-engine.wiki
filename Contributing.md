@@ -1,7 +1,7 @@
 If you're a kind soul and wish to contribute to Kettle, please read through this document.
 
 ## How to Contribute
-First, you'll need to [fork this repository](https://github.com/Restioson/kettle-engine/fork). Create a separate branch labeled according to the feature you're introducing (some good names are `optimization-rendering`, `feature-sound`, etc). Make your changes, commit & push them, and start a pull request.
+First, you'll need to [fork this repository](https://github.com/Restioson/kettle-engine/fork). Create a separate branch labeled according to the feature you're introducing (some good names are `optimization-rendering`, `feature-sound`, etc). Make your changes, commit (try to have clear messages) & push them, and start a pull request.
 
 ## Style
 
