@@ -42,7 +42,11 @@ catch (e: Exception) {
 - Make APIs simple and clear
 - Avoid unnecessary and temporary allocations
 - Use interfaces to generalise if needed
+- Do *not* use `I[interface]`! E.g `IMyInterface`
+- Where you do you interfaces, try to provide a base implementation (call it something along the lines of `Base[interface]`)
 - Use American English in code. This does not apply in comments
+- Avoid breaking API changes. Breaking changes are less likely to get merged (there's still a good chance they will be!)
+- That being said, where you can, use [defender methods](https://docs.oracle.com/javase/tutorial/java/IandI/defaultmethods.html) in interfaces.
 
 
 ## Licensing and Attributions
