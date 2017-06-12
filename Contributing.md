@@ -39,3 +39,4 @@ catch (e: Exception) {
 - Make APIs simple and clear
 - Avoid unnecessary and temporary allocations
 - Use interfaces to generalise if needed
+- Use American English in code. This does not apply in comments
