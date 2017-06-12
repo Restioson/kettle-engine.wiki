@@ -47,6 +47,7 @@ catch (e: Exception) {
 - Use American English in code. This does not apply in comments
 - Avoid breaking API changes. Breaking changes are less likely to get merged (there's still a good chance they will be!)
 - That being said, where you can, use [defender methods](https://docs.oracle.com/javase/tutorial/java/IandI/defaultmethods.html) in interfaces.
+- Use [KDoc](https://kotlinlang.org/docs/reference/kotlin-doc.html) comments!
 
 
 ## Licensing and Attributions
