@@ -5,8 +5,6 @@ If you feel that the wiki can be improved in any way (it's somewhat lacking at t
 - Pages should be in markdown
 - Pages should be in English
 - **Use code formatting!**. E.g:
-```
-\```kotlin
-fun hello() {}
-\```
-```
+    ```kotlin
+    fun hello() {}
+    ```
