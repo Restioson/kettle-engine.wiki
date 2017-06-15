@@ -7,4 +7,4 @@ If you feel that the wiki can be improved in any way (it's somewhat lacking at t
 - **Use code formatting!**. E.g:
     \```kotlin
     fun hello() {}
-    ```
+    \```
