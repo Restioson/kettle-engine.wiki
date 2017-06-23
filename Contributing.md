@@ -14,16 +14,16 @@ if (condition) {
     /* ... */
 }
 ```
-- Don't put other keywords stuff on end brace lines. E.g:
+- Do put other keywords stuff on end brace lines. E.g:
 ```kotlin
-// Don't do this
+// Do this
 try {
     /* ... */
 } catch (e: Exception) {
    /* ... */
 }
 
-// Do this
+// Don't do this this
 try {
    /* ... */
 }
