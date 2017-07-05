@@ -17,7 +17,7 @@ sourceCompatibility = 1.8
 sourceSets.main.java.srcDirs = [ 'src/kotlin/' ]
 
 buildscript {
-    ext.kotlin_version = '1.1.2-2'
+    ext.kotlin_version = '1.1.3-2'
 
     repositories {
         mavenCentral()
