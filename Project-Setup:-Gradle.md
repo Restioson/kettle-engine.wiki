@@ -7,7 +7,6 @@ Here is an example `build.gradle`:
 ```gradle
 apply plugin: 'java'
 apply plugin: 'kotlin'
-apply plugin: 'idea'
 apply plugin: 'com.github.johnrengelman.shadow'
 
 group 'GROUP'
