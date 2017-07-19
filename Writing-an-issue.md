@@ -19,6 +19,7 @@ Uploading a log is required *unless* you can confirm that it doesn't show anythi
 **System**: Windows 10
 **Run Configuration**: Built with Gradle and run jar
 **Latest Appearing Commit**: development/[to be committed]
+No log included as it did not differ due to the bug.
 
 The aspect ratio was slightly squashed. Only reproduced once
 ```
