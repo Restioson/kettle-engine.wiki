@@ -11,7 +11,7 @@ Issue format should follow the below:
 
 `[]` denotes an optional field, while `*` denotes a required field.
 
-#[Example](https://github.com/Restioson/kettle-engine/issues/1)
+# [Example](https://github.com/Restioson/kettle-engine/issues/1)
 ```markdown
 **Reproduction Rate**: once
 **System**: Windows 10
