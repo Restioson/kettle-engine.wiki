@@ -11,6 +11,8 @@ Issue format should follow the below:
 
 `[]` denotes an optional field, while `*` denotes a required field.
 
+Uploading a log is required *unless* you can confirm that it doesn't show anything about the bug. Include a reason why you did not upload the log file if this is the case.
+
 # [Example](https://github.com/Restioson/kettle-engine/issues/1)
 ```markdown
 **Reproduction Rate**: once
