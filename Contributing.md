@@ -5,6 +5,7 @@ First, you'll need to [fork this repository](https://github.com/Restioson/kettle
 
 ## Style
 
+- **Use ktlint**. To lint your code, do `gradle ktlintCheck`. To format it, do `gradle ktlintFormat`. Preferably do a format and then a check before you commit. [Travis CI](https://travis-ci.org/Restioson/kettle-engine) will fail the build if `gradle ktlintCheck` fails.
 - No [Hungarian Notation](https://en.wikipedia.org/wiki/Hungarian_notation)
 - No `m_` member prefixes
 - Always, when possible, use `this`
