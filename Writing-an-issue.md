@@ -6,7 +6,7 @@ Issue format should follow the below:
 **Run Configuration**: []
 **Latest Appearing Commit**: *
 
-*Description
+* Description
 ```
 
 `[]` denotes an optional field, while `*` denotes a required field.
